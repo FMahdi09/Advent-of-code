@@ -7,5 +7,6 @@
     <Folder Name="/2026/" />
     <Folder Name="/2026/1/">
         <Project Path="2026/1/Level1/Level1.csproj" />
+        <Project Path="2026/1/Level2/Level2.csproj" />
     </Folder>
 </Solution>
