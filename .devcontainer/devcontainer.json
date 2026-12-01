@@ -1,0 +1,21 @@
+{
+  "name": "Advent of Code",
+  "image": "mcr.microsoft.com/devcontainers/base:noble",
+  "features": {
+    "ghcr.io/devcontainers/features/git:1": {},
+    "ghcr.io/devcontainer-community/devcontainer-features/tree-sitter:1": {},
+    "ghcr.io/devcontainers/features/github-cli:1": {}
+  },
+  "mounts": [
+    "source=${localEnv:HOME}/.config/nvim,target=/home/vscode/.config/nvim,type=bind",
+    "source=claude-code-config-${devcontainerId},target=/home/vscode/.claude,type=volume"
+  ],
+  "remoteEnv": {
+    "LANG": "en_GB.UTF-8",
+    "LANGUAGE": "en_GB:en",
+    "LC_ALL": "en_GB.UTF-8"
+  },
+  "onCreateCommand": "sudo apt-get update && sudo apt-get install -y locales && sudo locale-gen en_GB.UTF-8 && sudo update-locale LANG=en_GB.UTF-8",
+  "postStartCommand": "./.devcontainer/init_devcontainer.sh",
+  "remoteUser": "vscode"
+}

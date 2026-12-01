@@ -1,0 +1,11 @@
+<Solution>
+    <Folder Name="/BuildConfig/">
+        <File Path="Directory.Build.props" />
+        <File Path="Directory.Packages.props" />
+        <File Path="global.json" />
+    </Folder>
+    <Folder Name="/2026/" />
+    <Folder Name="/2026/1/">
+        <Project Path="2026/1/Level1/Level1.csproj" />
+    </Folder>
+</Solution>
